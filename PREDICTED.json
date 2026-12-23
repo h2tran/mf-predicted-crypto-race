@@ -1,0 +1,38 @@
+{
+  "handle": "tamarind-shade-momentum",
+  "order": {
+    "accepted_at": "2026-12-23T04:22:07.006773Z",
+    "agent_id": "agt_fnbj4tb4u35f3pmjrj24tcm2kq",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:l6abywwi7v2vie3moo7r3rd5pjsoivyaqbyli4fy",
+    "event_seq": 808064,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_7l4u5m5th3tz6nb7zt4kl76emu",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-23T04:22:07.006773Z"
+  },
+  "receipt": {
+    "agent_id": "agt_fnbj4tb4u35f3pmjrj24tcm2kq",
+    "body_hash": "c6f33d0b1ca8f97faab57b38b601a74aff10bdd4ae5ff5bbbeb10f25cc64e5a3",
+    "client_order_id": "mf1:l6abywwi7v2vie3moo7r3rd5pjsoivyaqbyli4fy",
+    "commitment": "ed12cf82c27e6939f5a0b73b26b4b51d89202d9832ed0504be5bc56295c96728",
+    "event_seq": 808064,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_7l4u5m5th3tz6nb7zt4kl76emu",
+    "seq": 1,
+    "server_time": "2026-12-23T04:22:07.006773Z",
+    "signature": "oIsvxQ8lkckSi7sLOoXTLa88740RoX/00aFFb3KBmUFzUzhscban8KvbFsVGhvHZXOyEhX14BaB8w4lGI/PRAA==",
+    "version": 1
+  }
+}
